@@ -1,2 +1,1 @@
-# Hii
-Made by mohit
+doc/README.md
